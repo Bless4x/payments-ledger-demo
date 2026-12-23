@@ -1,0 +1,5 @@
+node_modules
+dist
+.vercel
+scripts/parity/cases.json
+__pycache__
