@@ -6,6 +6,7 @@ import HowItWorks from './HowItWorks.jsx';
 
 const PORTFOLIO = 'https://blessedmasai.inkristdesigns.tech';
 const REPO = 'https://github.com/Bless4x/payments-ledger';
+const LIVE_API = 'https://blessedmasai-payments-ledger-api.vercel.app/docs';
 const JSON_HEADERS = { 'Content-Type': 'application/json' };
 
 const SEED_ACCOUNTS = ['Amina', 'Brian', 'Wanjiku'];
@@ -430,9 +431,13 @@ export default function App() {
       </a>
       <div className="demo-banner">
         Learning project with made-up people and money. It runs in your browser and follows the same rules as the real API; the real API
-        and its 77 tests are{' '}
+        and its 83 tests are{' '}
         <a href={REPO} target="_blank" rel="noreferrer">
           on GitHub
+        </a>
+        , and the real API is also{' '}
+        <a href={LIVE_API} target="_blank" rel="noreferrer">
+          running online
         </a>
         .
       </div>
@@ -448,7 +453,10 @@ export default function App() {
             lost, never created and never paid twice.
           </p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href={REPO} target="_blank" rel="noreferrer">
+            <a className="btn btn-primary" href={LIVE_API} target="_blank" rel="noreferrer">
+              Try the real API
+            </a>
+            <a className="btn btn-ghost" href={REPO} target="_blank" rel="noreferrer">
               View the code on GitHub
             </a>
             <a className="btn btn-ghost" href={PORTFOLIO}>
@@ -458,7 +466,7 @@ export default function App() {
           <p className="honest">
             <strong>What this is:</strong> the real project is an API built with FastAPI (Python) and a Postgres database. This page is a
             simulation that runs in your browser and follows the same rules as the real API: same routes, same status codes, same error
-            messages. Nothing is sent anywhere and the data resets when you reload. The real API and its 77 tests are on GitHub.
+            messages. Nothing is sent anywhere and the data resets when you reload. The real API and its 83 tests are on GitHub, and the real API also runs online: open its interactive docs and send real requests to a real Postgres database.
           </p>
           <nav className="jump" aria-label="On this page">
             <a href="#try">Try it</a>

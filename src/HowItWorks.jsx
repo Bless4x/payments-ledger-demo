@@ -149,7 +149,7 @@ export default function HowItWorks({ customerTotal, fundingBalance }) {
             saved, and refuses any edit or delete of history.
           </li>
           <li>
-            True simultaneous requests cannot happen inside one browser tab. The real API's 77 tests run against a real Postgres database,
+            True simultaneous requests cannot happen inside one browser tab. The real API's 83 tests run against a real Postgres database,
             including tests that fire 10, 20 and 50 requests at once from separate threads.
           </li>
           <li>All people and amounts are made up. This is a learning project, not a production payments system.</li>

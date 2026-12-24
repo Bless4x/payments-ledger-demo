@@ -1,10 +1,12 @@
 # Payments Ledger · live demo
 
+The real API is also hosted: https://blessedmasai-payments-ledger-api.vercel.app/docs (send real requests to a real Postgres database).
+
 An interactive, in-browser version of [payments-ledger](https://github.com/Bless4x/payments-ledger), a double-entry payments ledger API built with FastAPI and Postgres.
 
 The visitor opens wallets, deposits money and sends payments, and watches the result as it happens: balances, the journal of debit and credit lines, a trial balance check, and the exact HTTP request and response for every action. A "Break it" section tries the things that go wrong in real payment apps: a double tap or network retry, overspending, 20 payments at once, reusing an idempotency key with a different amount, paying out of the funding account, a missing key, and half a cent.
 
-> **Learning project with made-up people and money.** It runs in your browser and follows the same rules as the real API; the real API and its 77 tests are on GitHub. Nothing is sent to a server, and the data resets when you reload.
+> **Learning project with made-up people and money.** It runs in your browser and follows the same rules as the real API; the real API and its 83 tests are on GitHub. Nothing is sent to a server, and the data resets when you reload.
 
 ## How it relates to the real API
 
@@ -24,7 +26,7 @@ What it cannot copy:
 
 ## Where the numbers come from
 
-There is no dataset. Every balance, total and status code on the page is computed live by `src/ledger.js` from the requests you make. The starting state comes from real requests too: three `POST /accounts` calls (Amina, Brian, Wanjiku) and three `POST /deposits` calls (KES 5,000, 1,500 and 3,000). The "77 tests" figure is the size of the real project's pytest suite.
+There is no dataset. Every balance, total and status code on the page is computed live by `src/ledger.js` from the requests you make. The starting state comes from real requests too: three `POST /accounts` calls (Amina, Brian, Wanjiku) and three `POST /deposits` calls (KES 5,000, 1,500 and 3,000). The "83 tests" figure is the size of the real project's pytest suite.
 
 ## Run it
 

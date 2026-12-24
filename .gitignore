@@ -3,3 +3,5 @@ dist
 .vercel
 scripts/parity/cases.json
 __pycache__
+
+.vercel
